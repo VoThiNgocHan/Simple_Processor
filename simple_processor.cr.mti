@@ -1,0 +1,18 @@
+D:/HK2_2024-2025/HDL/Tham_khao/simple_processor/simple_proc.v {1 {vlog -work work {D:\HK2_2024-2025\HDL\Tham_khao\simple_processor\simple_proc.v}
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module proc
+-- Compiling module dec3to8
+-- Compiling module regn
+-- Compiling module ctrl_unit
+
+Top level modules:
+	proc
+
+} {} {}} D:/HK2_2024-2025/HDL/Tham_khao/simple_processor/tb.v {1 {vlog -work work {D:\HK2_2024-2025\HDL\Tham_khao\simple_processor\tb.v}
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module simple_proc_tb
+
+Top level modules:
+	simple_proc_tb
+
+} {} {}}

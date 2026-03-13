@@ -1,0 +1,138 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\13.0sp1
+vctrl_unit
+Z1 !s100 beLDSZ1mjg=V84^[FHA=W0
+Z2 IQV=@<[:oPcagfz@Ka2T0j0
+Z3 Vg:bJ85`1CZEkA<mK3`^?D3
+Z4 dD:\NLS_Intern\simple_processor
+Z5 w1773306423
+Z6 8D:/NLS_Intern/simple_processor/simple_proc.v
+Z7 FD:/NLS_Intern/simple_processor/simple_proc.v
+L0 98
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s108 1773306435.011000
+Z10 !s107 D:/NLS_Intern/simple_processor/simple_proc.v|
+Z11 !s90 -reportprogress|300|-work|work|D:/NLS_Intern/simple_processor/simple_proc.v|
+Z12 o-work work -O0
+!i10b 1
+!s85 0
+!s101 -O0
+vdec3to8
+Z13 !s100 :cZR3DJmMjdeWUkNAVGMl3
+Z14 I^3>DJ[cFH600kOF=>ShgZ2
+Z15 VTZ8hRmUnCW_`=n8FGhlnz3
+R4
+R5
+R6
+R7
+L0 59
+R8
+r1
+31
+R9
+R10
+R11
+R12
+!i10b 1
+!s85 0
+!s101 -O0
+vproc
+Z16 IF=L2?zM1EY[DLA]2G6fT:3
+Z17 VzReU[M5=I?MRk`zn8;=2n3
+R4
+R5
+R6
+R7
+L0 1
+R8
+r1
+31
+R9
+R10
+R11
+R12
+Z18 !s100 mI;?2N?YdjFo?M9McecFk0
+!i10b 1
+!s85 0
+!s101 -O0
+vregn
+Z19 !s100 cVoTFWa>>`=LlWVh1k;fG0
+Z20 I@TPO?44DT7dB_Y[mH7:`?1
+Z21 V0TNMVS@M?H5`nK9`_GR>h3
+R4
+R5
+R6
+R7
+L0 83
+R8
+r1
+31
+R9
+R10
+R11
+R12
+!i10b 1
+!s85 0
+!s101 -O0
+vsimple_proc
+Z22 !s100 3Nb00hZSn18]K0CMbZeWQ0
+Z23 Imi05TMU8ojlcDKLW3LXBm0
+Z24 VO5C1N=]b]83m8cP:TO`2d1
+Z25 dD:\HK2_2024-2025\HDL\Tham_khao\simple_processor
+Z26 w1772201922
+Z27 8D:\HK2_2024-2025\HDL\Tham_khao\simple_processor\tb.v
+Z28 FD:\HK2_2024-2025\HDL\Tham_khao\simple_processor\tb.v
+L0 1
+R8
+r1
+31
+Z29 !s90 -reportprogress|300|-work|work|D:\HK2_2024-2025\HDL\Tham_khao\simple_processor\tb.v|
+R12
+Z30 !s108 1772252851.851000
+Z31 !s107 D:\HK2_2024-2025\HDL\Tham_khao\simple_processor\tb.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vsimple_proc_tb
+!i10b 1
+!s100 WX0gKLM^fj;<94bIEh6[X0
+IA8cMnamhc[dL]?ikL8=n`1
+Z32 V0FdeOmT8z9oz[V6QV_m120
+R4
+w1773371198
+Z33 8D:\NLS_Intern\simple_processor\tb.v
+Z34 FD:\NLS_Intern\simple_processor\tb.v
+L0 1
+R8
+r1
+!s85 0
+31
+!s108 1773371206.695000
+!s107 D:\NLS_Intern\simple_processor\tb.v|
+Z35 !s90 -reportprogress|300|-work|work|D:\NLS_Intern\simple_processor\tb.v|
+!s101 -O0
+R12
+vtb_top_processor
+Z36 I^WDB`25K?I35MRMf0?YAP1
+Z37 VUWJ7Lgi`ji=f=mn;]=2Io1
+R25
+Z38 w1772102145
+R27
+R28
+L0 1
+R8
+r1
+31
+R29
+R12
+Z39 !s100 YXJIc`9N04LjlFlBJo;jE0
+Z40 !s108 1772102153.737000
+R31
+!i10b 1
+!s85 0
+!s101 -O0
